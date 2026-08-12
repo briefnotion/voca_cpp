@@ -1,0 +1,12 @@
+build/CMakeCache.txt
+build/CMakeFiles/
+build/cmake_install.cmake
+build/Makefile
+build/libvoca.a
+build/voca_demo
+build/_deps/
+build/compile_commands.json
+
+# ggml model weights - large binary assets, not source. Fetch with
+# models/fetch-model.sh instead of committing them.
+models/*.bin
